@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de" data-title-de="Datenschutzerklärung – GolfRangeDrills" data-title-en="Privacy Policy – GolfRangeDrills">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Datenschutzerklärung der iOS-App GolfRangeDrills (TestFlight Beta).">
+<title>Datenschutzerklärung – GolfRangeDrills</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<style>
+:root{--bg:#f6f7f8;--card:#ffffff;--text:#1c1f23;--muted:#5c6470;--line:#e3e6ea;--accent:#1f7a45;--accent-soft:#e8f3ec;--shadow:0 1px 2px rgba(0,0,0,.05)}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0f11;--card:#17191c;--text:#eceef1;--muted:#a2a9b3;--line:#2a2d32;--accent:#5cc98a;--accent-soft:#16281d;--shadow:none}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--card);padding:6px 10px;border-radius:6px}
+.skip:focus{left:12px;z-index:10}
+header.hero{padding:40px 0 8px}
+.hero-row{display:flex;align-items:center;gap:18px}
+.appicon{width:84px;height:84px;border-radius:19px;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+h1{font-size:1.9rem;line-height:1.2;margin:0;letter-spacing:-.01em}
+.subtitle{margin:4px 0 0;color:var(--muted);font-size:1rem}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:26px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.97rem}
+nav.toc a{text-decoration:none;font-weight:500}
+nav.toc a:hover{text-decoration:underline}
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.langsw button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-size:.9rem;font-weight:600;padding:3px 12px;border-radius:999px;cursor:pointer}
+.langsw button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+main{padding:8px 0 24px}
+section.block{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin:22px 0;box-shadow:var(--shadow)}
+h2{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+h3{font-size:1.08rem;margin:26px 0 6px}
+p,ul{margin:10px 0}
+ul{padding-left:1.3em}
+li{margin:4px 0}
+.lead{color:var(--muted)}
+.muted{color:var(--muted);font-size:.92rem}
+.contact{background:var(--accent-soft);border-radius:12px;padding:12px 16px;margin:14px 0}
+footer{padding:10px 0 40px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;border-top:1px solid var(--line);padding-top:18px}
+.back{display:inline-block;margin:14px 0 0}
+/* Sprache: Standard Deutsch; Englisch per Klasse (JS) oder ohne JS per #en */
+.l-en{display:none}
+html.lang-en .l-de{display:none}
+html.lang-en .l-en{display:block}
+html.lang-en span.l-en{display:inline}
+span.l-de{display:inline}
+html:not(.js):has(#en:target) .l-de{display:none}
+html:not(.js):has(#en:target) .l-en{display:block}
+html:not(.js):has(#en:target) span.l-en{display:inline}
+.langsw .nojs{display:none}
+html:not(.js) .langsw .js{display:none}
+html:not(.js) .langsw .nojs{display:inline-flex}
+html:not(.js) .langsw .nojs a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:600;padding:3px 12px;border-radius:999px}
+html:not(.js) .langsw .nojs a.de{background:var(--accent-soft);color:var(--accent)}
+html:not(.js):has(#en:target) .langsw .nojs a.de{background:transparent;color:var(--muted)}
+html:not(.js):has(#en:target) .langsw .nojs a.en{background:var(--accent-soft);color:var(--accent)}
+@media (max-width:520px){body{font-size:16px}.hero-row{gap:14px}.appicon{width:68px;height:68px;border-radius:15px}h1{font-size:1.6rem}section.block{padding:20px 18px;border-radius:14px}header.hero{padding-top:28px}}
+@media print{body{background:#fff}.langsw{display:none}}
+</style>
+</head>
+<body>
+<span id="de" hidden></span><span id="en" hidden></span>
+<a class="skip" href="#inhalt"><span class="l-de" lang="de">Zum Inhalt springen</span><span class="l-en" lang="en">Skip to content</span></a>
+<header class="hero"><div class="wrap">
+  <div class="hero-row">
+    <img class="appicon" src="icon-180.png" width="84" height="84" alt="GolfRangeDrills App-Icon">
+    <div>
+      <h1>GolfRangeDrills</h1>
+      <p class="subtitle"><span class="l-de" lang="de">Trainings-App für die Driving Range – TestFlight Beta</span><span class="l-en" lang="en">Training app for the driving range – TestFlight beta</span></p>
+    </div>
+  </div>
+  <div class="toolbar">
+    <nav class="toc" aria-label="Navigation">
+      <a href="index.html"><span class="l-de" lang="de">← Zur Startseite</span><span class="l-en" lang="en">← Back to home</span></a>
+      <a href="index.html#support"><span class="l-de" lang="de">Support</span><span class="l-en" lang="en">Support</span></a>
+    </nav>
+    <div class="langsw" role="group" aria-label="Sprache / Language">
+      <span class="js"><button type="button" data-lang="de" aria-pressed="true" lang="de">DE</button><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button></span>
+      <span class="nojs"><a class="de" href="#de" lang="de" hreflang="de">DE</a><a class="en" href="#en" lang="en" hreflang="en">EN</a></span>
+    </div>
+  </div>
+</div></header>
+<main id="inhalt"><div class="wrap">
+
+<section class="block" id="datenschutz" aria-labelledby="h-privacy">
+  <div class="l-de" lang="de">
+    <h2 id="h-privacy">Datenschutzerklärung</h2>
+    <p class="lead">Diese Datenschutzerklärung gilt für die iOS-App „GolfRangeDrills“ (in der App auch „Golf Range Drills“) für iPhone und iPad sowie für diese Webseite.</p>
+
+    <h3>1. Verantwortlicher</h3>
+    <p>Siegfried Lassak<br>Dorfstraße 32<br>40629 Düsseldorf<br>Deutschland<br>E-Mail: <a href="mailto:slassak@web.de">slassak@web.de</a></p>
+
+    <h3>2. Kurz gesagt</h3>
+    <ul>
+      <li>Deine Trainingsdaten gehören Dir: Sie bleiben auf Deinem Gerät und – wenn Du iCloud nutzt – in Deiner eigenen, privaten iCloud.</li>
+      <li>Ich als Entwickler habe <b>keinen Zugriff</b> auf Deine Daten. Es gibt keinen eigenen Server.</li>
+      <li>Du brauchst <b>kein Konto</b> und musst Dich nicht registrieren.</li>
+      <li>Die App enthält <b>keine Werbung</b>, <b>kein Tracking</b> und <b>keine Analyse- oder Werbe-SDKs</b> von Drittanbietern.</li>
+    </ul>
+
+    <h3>3. Welche Daten die App verarbeitet und wo sie gespeichert werden</h3>
+    <p>Die App speichert ausschließlich die Angaben, die Du beim Training selbst einträgst, zum Beispiel:</p>
+    <ul>
+      <li>Deine Schläger (Name, Marke, Schlagweite) und Flugkategorien,</li>
+      <li>Deine Drills mit Bewertungen sowie Runden auf der Range mit ihren Schlägen und Ergebnissen,</li>
+      <li>selbst angelegte Plätze für die Range-Runde,</li>
+      <li>Namen, die Du in der Challenge einträgst (zum Beispiel „Mein Name“ und gemerkte Spielernamen),</li>
+      <li>Deine Einstellungen (zum Beispiel Einheit, Darstellung und Farbschema).</li>
+    </ul>
+    <p>Diese Daten werden <b>ausschließlich lokal auf Deinem Gerät</b> gespeichert (Trainingsdaten in einer Core-Data-Datenbank, Einstellungen und Namen in den lokalen App-Einstellungen). Wenn Du auf Deinem Gerät mit Deiner Apple-ID bei iCloud angemeldet bist und iCloud für die App zur Verfügung steht, gleicht die App die Trainingsdaten mit Deiner <b>persönlichen, privaten iCloud-Datenbank</b> ab (Apple CloudKit), damit sie auf Deinen eigenen Geräten verfügbar sind. „Mein Name“ wird in diesem Fall über den iCloud-Schlüssel-Wert-Speicher Deiner Apple-ID abgeglichen.</p>
+    <p>Die App fragt keine Standortdaten, Kontakte, Fotos oder Gesundheitsdaten ab und greift nicht auf sie zu.</p>
+    <p>Rechtsgrundlage für die Speicherung ist die Bereitstellung der App, die Du nutzt (Art. 6 Abs. 1 lit. b DSGVO). Die Speicherung in iCloud erfolgt durch Apple nach den Bedingungen Deines Apple-Accounts; siehe die <a href="https://www.apple.com/legal/privacy/de-ww/" rel="noopener">Datenschutzrichtlinie von Apple</a>.</p>
+
+    <h3>4. Kein Zugriff durch den Entwickler, keine Weitergabe</h3>
+    <p>Ich betreibe keinen eigenen Server und habe keinen Zugriff auf Deine Trainingsdaten oder Deine private iCloud-Datenbank. Deine Daten werden von mir weder ausgewertet noch an Dritte weitergegeben oder verkauft. Die App enthält keine Werbung, kein Tracking und keine Analyse-SDKs von Drittanbietern.</p>
+
+    <h3>5. TestFlight-Beta</h3>
+    <p>Wenn Du die App über Apple TestFlight testest, gelten für Absturzberichte, Nutzungsinformationen der Beta und Test-Feedback, das Du über TestFlight sendest, zusätzlich die Datenschutzbedingungen von Apple für TestFlight. Diese Daten werden von Apple verarbeitet und dem Entwickler zur Verbesserung der App bereitgestellt. Bitte achte bei Screenshots und Kommentaren darauf, keine persönlichen Angaben anderer Personen weiterzugeben. Siehe die <a href="https://www.apple.com/legal/privacy/de-ww/" rel="noopener">Datenschutzrichtlinie von Apple</a>.</p>
+
+    <h3>6. Speicherdauer und Löschung</h3>
+    <p>Deine Daten bleiben gespeichert, bis Du sie löschst. Du hast jederzeit die volle Kontrolle:</p>
+    <ul>
+      <li><b>In der App:</b> Einzelne Einträge kannst Du direkt löschen. Unter „Einstellungen“ → „Zurücksetzen“ kannst Du nur Drills und Runden löschen oder die App auf Werkseinstellungen zurücksetzen.</li>
+      <li><b>App entfernen:</b> Wenn Du die App von Deinem Gerät löschst, werden die lokal gespeicherten Daten der App entfernt.</li>
+      <li><b>iCloud:</b> Die in iCloud gespeicherten Daten der App kannst Du in den iOS-Einstellungen verwalten bzw. löschen (Einstellungen → Dein Name → iCloud → Speicher verwalten bzw. Apps, die iCloud verwenden).</li>
+    </ul>
+
+    <h3>7. Deine Rechte nach der DSGVO</h3>
+    <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Da Deine App-Daten nur auf Deinem Gerät und in Deiner eigenen iCloud liegen, kannst Du sie dort jederzeit selbst einsehen, ändern und löschen. Bei Fragen erreichst Du mich per E-Mail an <a href="mailto:slassak@web.de">slassak@web.de</a>.</p>
+    <p>Außerdem hast Du das Recht, Dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf.</p>
+
+    <h3>8. Kontakt per E-Mail</h3>
+    <p>Wenn Du mir schreibst, verarbeite ich Deine Angaben (zum Beispiel Deine E-Mail-Adresse und den Inhalt Deiner Nachricht) nur, um Deine Anfrage zu bearbeiten (Art. 6 Abs. 1 lit. b oder f DSGVO). Ich lösche sie, sobald sie dafür nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+
+    <h3>9. Diese Webseite</h3>
+    <p>Diese Webseite wird über <b>GitHub Pages</b> gehostet, einen Dienst von GitHub (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten in Server-Logs, zum Beispiel IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browserinformationen, um die Seite auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren Bereitstellung der Seite). Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Die Webseite selbst setzt <b>keine Cookies</b>, verwendet <b>kein Tracking</b> und lädt <b>keine externen Schriften, Skripte oder Bilder</b>. Die Sprachwahl (Deutsch/Englisch) wird nur bis zum Schließen des Browser-Tabs im Browser gemerkt und nicht an mich oder Dritte übertragen.</p>
+
+    <h3>10. Änderungen</h3>
+    <p>Ich passe diese Datenschutzerklärung an, wenn sich die App oder die rechtlichen Anforderungen ändern, spätestens mit der späteren Marketing-Webseite zum App-Store-Start.</p>
+    <p class="muted">Stand: Dezember 2026</p>
+  </div>
+
+  <div class="l-en" lang="en">
+    <h2>Privacy Policy</h2>
+    <p class="lead">This privacy policy applies to the iOS app “GolfRangeDrills” (also shown as “Golf Range Drills”) for iPhone and iPad and to this website.</p>
+
+    <h3>1. Controller</h3>
+    <p>Siegfried Lassak<br>Dorfstraße 32<br>40629 Düsseldorf<br>Germany<br>Email: <a href="mailto:slassak@web.de">slassak@web.de</a></p>
+
+    <h3>2. In short</h3>
+    <ul>
+      <li>Your training data belongs to you: it stays on your device and – if you use iCloud – in your own private iCloud.</li>
+      <li>As the developer, I have <b>no access</b> to your data. There is no server of my own.</li>
+      <li>You do <b>not need an account</b> and do not have to register.</li>
+      <li>The app contains <b>no advertising</b>, <b>no tracking</b> and <b>no third-party analytics or advertising SDKs</b>.</li>
+    </ul>
+
+    <h3>3. What data the app processes and where it is stored</h3>
+    <p>The app only stores the information you enter yourself while training, for example:</p>
+    <ul>
+      <li>your clubs (name, brand, distance) and ball-flight categories,</li>
+      <li>your drills with ratings as well as range rounds with their shots and results,</li>
+      <li>courses you create for the range round,</li>
+      <li>names you enter in the challenge (for example “My name” and remembered player names),</li>
+      <li>your settings (for example unit, presentation and colour scheme).</li>
+    </ul>
+    <p>This data is stored <b>exclusively locally on your device</b> (training data in a Core Data database; settings and names in the app’s local settings). If you are signed in to iCloud with your Apple Account on your device and iCloud is available to the app, the app syncs your training data with <b>your personal, private iCloud database</b> (Apple CloudKit) so that it is available on your own devices. In this case, “My name” is synced via the iCloud key-value storage of your Apple Account.</p>
+    <p>The app does not request or access location data, contacts, photos or health data.</p>
+    <p>The legal basis for storage is the provision of the app you use (Art. 6(1)(b) GDPR). Storage in iCloud is carried out by Apple under the terms of your Apple Account; see the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.</p>
+
+    <h3>4. No access by the developer, no sharing</h3>
+    <p>I do not operate my own server and have no access to your training data or your private iCloud database. I do not analyse, share or sell your data. The app contains no advertising, no tracking and no third-party analytics SDKs.</p>
+
+    <h3>5. TestFlight beta</h3>
+    <p>If you test the app via Apple TestFlight, Apple’s TestFlight privacy terms additionally apply to crash reports, beta usage information and any test feedback you send via TestFlight. This data is processed by Apple and made available to the developer to improve the app. When sending screenshots and comments, please avoid sharing personal information about other people. See the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.</p>
+
+    <h3>6. Retention and deletion</h3>
+    <p>Your data remains stored until you delete it. You are in full control at any time:</p>
+    <ul>
+      <li><b>In the app:</b> you can delete individual entries directly. Under “Settings” → “Reset” you can delete only drills and rounds or reset the app to factory settings.</li>
+      <li><b>Removing the app:</b> deleting the app from your device removes the app’s locally stored data.</li>
+      <li><b>iCloud:</b> you can manage or delete the app’s data stored in iCloud in the iOS Settings (Settings → your name → iCloud → Manage Storage or apps using iCloud).</li>
+    </ul>
+
+    <h3>7. Your rights under the GDPR</h3>
+    <p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection (Art. 21). As your app data is stored only on your device and in your own iCloud, you can view, change and delete it there yourself at any time. If you have questions, you can reach me by email at <a href="mailto:slassak@web.de">slassak@web.de</a>.</p>
+    <p>You also have the right to lodge a complaint with a data protection supervisory authority, for example the State Commissioner for Data Protection and Freedom of Information of North Rhine-Westphalia (LDI NRW), Kavalleriestraße 2–4, 40213 Düsseldorf, Germany.</p>
+
+    <h3>8. Contact by email</h3>
+    <p>If you write to me, I process your details (for example your email address and the content of your message) only to handle your enquiry (Art. 6(1)(b) or (f) GDPR). I delete them as soon as they are no longer needed for this purpose and no statutory retention obligations apply.</p>
+
+    <h3>9. This website</h3>
+    <p>This website is hosted on <b>GitHub Pages</b>, a service provided by GitHub (GitHub, Inc., USA). When you visit the site, GitHub processes technically necessary data in server logs, such as IP address, date and time, requested page and browser information, in order to deliver the site and keep it secure. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in providing the site securely). More information: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
+    <p>The website itself uses <b>no cookies</b>, <b>no tracking</b> and loads <b>no external fonts, scripts or images</b>. Your language choice (German/English) is only remembered in your browser until you close the tab and is not transmitted to me or to third parties.</p>
+
+    <h3>10. Changes</h3>
+    <p>I will update this privacy policy if the app or legal requirements change, at the latest with the future marketing website for the App Store launch.</p>
+    <p class="muted">Last updated: December 2026</p>
+  </div>
+</section>
+
+<p class="back"><a href="index.html"><span class="l-de" lang="de">← Zurück zur Startseite (Support &amp; Impressum)</span><span class="l-en" lang="en">← Back to home (Support &amp; Legal Notice)</span></a></p>
+
+</div></main>
+<footer><div class="wrap">
+  <div>© 2026 Siegfried Lassak · GolfRangeDrills</div>
+  <div><span class="l-de" lang="de"><a href="index.html">Startseite</a> · <a href="index.html#support">Support</a> · <a href="index.html#impressum">Impressum</a></span><span class="l-en" lang="en"><a href="index.html">Home</a> · <a href="index.html#support">Support</a> · <a href="index.html#impressum">Legal Notice</a></span></div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add('js');
+  var titles={de:root.getAttribute('data-title-de'),en:root.getAttribute('data-title-en')};
+  function norm(v){v=(v||'').toLowerCase();return (v==='en'||v==='de')?v:null;}
+  function fromUrl(){
+    var h=norm(location.hash.replace(/^#/,''));
+    if(h) return h;
+    try{var q=norm(new URLSearchParams(location.search).get('lang'));if(q) return q;}catch(e){}
+    return null;
+  }
+  function stored(){try{return norm(sessionStorage.getItem('grd-lang'));}catch(e){return null;}}
+  function apply(lang,save){
+    lang=norm(lang)||'de';
+    root.lang=lang;
+    root.classList.toggle('lang-en',lang==='en');
+    if(titles[lang]) document.title=titles[lang];
+    var btns=document.querySelectorAll('.langsw button[data-lang]');
+    for(var i=0;i<btns.length;i++){btns[i].setAttribute('aria-pressed',btns[i].getAttribute('data-lang')===lang?'true':'false');}
+    if(save){try{sessionStorage.setItem('grd-lang',lang);}catch(e){}}
+  }
+  var initial=fromUrl();
+  apply(initial||stored()||'de',!!initial);
+  window.addEventListener('hashchange',function(){var h=norm(location.hash.replace(/^#/,''));if(h) apply(h,true);});
+  document.addEventListener('click',function(ev){
+    var t=ev.target;
+    var b=t&&t.closest?t.closest('.langsw button[data-lang]'):null;
+    if(b){
+      var lang=b.getAttribute('data-lang');
+      apply(lang,true);
+      try{
+        var u=new URL(location.href);
+        u.searchParams.delete('lang');
+        u.hash=lang;
+        history.replaceState(null,'',u.pathname+u.search+u.hash);
+      }catch(e){}
+      return;
+    }
+    // Beim Wechsel zwischen index.html und privacy.html die gewaehlte Sprache mitgeben
+    var a=t&&t.closest?t.closest('a[href]'):null;
+    if(a){
+      var href=a.getAttribute('href');
+      if(/^(index|privacy)\.html/.test(href)&&href.indexOf('#')<0){
+        a.setAttribute('href',href+(root.lang==='en'?'#en':'#de'));
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
