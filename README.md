@@ -29,7 +29,7 @@ github-pages-privacy/
 
 ## Hinweise
 
-- Alle Kontakt- und Impressumsangaben (Siegfried Lassak, Dorfstraße 32, 40629 Düsseldorf, slassak@web.de) stammen aus dem bestehenden Impressum der Landingpage (`landingpage-neu/impressum.html`). Es gibt keine offenen Platzhalter.
+- Alle Kontakt- und Impressumsangaben (Siegfried Lassak, Dorfstraße 32, 40629 Düsseldorf, golfrangedrills@slassak.de) stammen aus dem bestehenden Impressum der Landingpage (`landingpage-neu/impressum.html`). Es gibt keine offenen Platzhalter.
 - Wenn später die Marketing-Landingpage kommt, kann sie diese Seiten unter derselben Adresse ersetzen – die Datenschutz-URL sollte dabei erhalten bleiben (z. B. weiterhin `privacy.html`), damit der Eintrag in App Store Connect gültig bleibt.
 - Lokal ansehen: `python3 -m http.server 8000` in diesem Ordner, dann <http://localhost:8000> öffnen.
 - Keine Rechtsberatung: Vor dem App-Store-Start die Texte bei Bedarf rechtlich prüfen lassen.
