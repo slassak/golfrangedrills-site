@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html lang="de" data-title-de="GolfRangeDrills – Datenschutz &amp; Support" data-title-en="GolfRangeDrills – Privacy &amp; Support">
+<html lang="de" data-title-de="GolfRangeDrills – Gezielt üben auf der Driving Range" data-title-en="GolfRangeDrills – Practice with a plan at the driving range">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="Datenschutzerklärung, Support und Impressum der iOS-App GolfRangeDrills (TestFlight Beta).">
-<title>GolfRangeDrills – Datenschutz &amp; Support</title>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08100c">
+<meta name="description" content="GolfRangeDrills: zufällige Drills aus Schläger und Flugkurve, ehrliche Bewertung, Analyse Deiner Stärken und Schwächen und Challenge für iPhone und iPad. Jetzt als TestFlight-Beta – mit Support, Datenschutz und Impressum.">
+<meta property="og:title" content="GolfRangeDrills – Gezielt üben auf der Driving Range">
+<meta property="og:image" content="img/ipad-analyse.webp">
+<title>GolfRangeDrills – Gezielt üben auf der Driving Range</title>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <style>
-:root{--bg:#f6f7f8;--card:#ffffff;--text:#1c1f23;--muted:#5c6470;--line:#e3e6ea;--accent:#1f7a45;--accent-soft:#e8f3ec;--shadow:0 1px 2px rgba(0,0,0,.05)}
-@media (prefers-color-scheme:dark){:root{--bg:#0e0f11;--card:#17191c;--text:#eceef1;--muted:#a2a9b3;--line:#2a2d32;--accent:#5cc98a;--accent-soft:#16281d;--shadow:none}}
+:root{--bg:#08100c;--bg2:#0d1812;--card:#12211a;--card2:#0d1812;--text:#e8f1ec;--muted:#9db3a6;--line:#1f3629;--accent:#2fbf71;--accent2:#1f9d55;--lime:#b9f26b;--accent-ink:#04120a;--accent-soft:#12301f;--shadow:none}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65}
@@ -62,33 +64,194 @@ html:not(.js) .langsw .nojs a.de{background:var(--accent-soft);color:var(--accen
 html:not(.js):has(#en:target) .langsw .nojs a.de{background:transparent;color:var(--muted)}
 html:not(.js):has(#en:target) .langsw .nojs a.en{background:var(--accent-soft);color:var(--accent)}
 @media (max-width:520px){body{font-size:16px}.hero-row{gap:14px}.appicon{width:68px;height:68px;border-radius:15px}h1{font-size:1.6rem}section.block{padding:20px 18px;border-radius:14px}header.hero{padding-top:28px}}
+
+/* ---- Landingpage (Dark Mode) ---- */
+.wide{max-width:1180px;margin:0 auto;padding:0 24px}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(8,16,12,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .wide{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;font-size:1.05rem}
+.brand img{width:34px;height:34px;border-radius:8px}
+.topnav{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;font-size:.95rem}
+.topnav a{color:var(--muted);text-decoration:none;font-weight:500}
+.topnav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accent-ink)!important;font-weight:700;text-decoration:none!important;padding:13px 22px;border-radius:999px;border:2px solid var(--accent);font-size:1rem;line-height:1.2}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:var(--accent)!important}
+.btn.small{padding:7px 14px;font-size:.9rem}
+.lp-hero{padding:64px 0 40px;background:radial-gradient(900px 500px at 80% 10%,rgba(47,191,113,.18),transparent 60%),radial-gradient(700px 400px at 0% 0%,rgba(185,242,107,.07),transparent 60%)}
+.lp-hero .grid{display:grid;grid-template-columns:1.02fr 1.25fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:5px 13px;font-size:.86rem;font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(47,191,113,.2)}
+.lp-hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem);line-height:1.08;letter-spacing:-.025em;margin:18px 0 14px}
+.lp-hero h1 em{font-style:normal;color:var(--accent)}.btn:hover{background:var(--lime);border-color:var(--lime);filter:none}.brand img{box-shadow:0 0 0 2px var(--accent2)}
+.lp-hero .lead{font-size:1.12rem;color:var(--muted);max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 10px}
+.beta-note{font-size:.9rem;color:var(--muted);margin:6px 0 0}
+.beta-note b{color:var(--accent)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--muted);font-size:.92rem}
+.facts > span:before{content:"✓ ";color:var(--accent);font-weight:700}
+.devices{position:relative;padding-bottom:36px}
+.ipad{background:#000;border:10px solid #26302b;border-radius:26px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px #41504a;overflow:hidden}
+.ipad img,.iphone img{display:block;width:100%;height:auto}
+.iphone{background:#000;border:7px solid #26302b;border-radius:34px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px #41504a;overflow:hidden}
+.iphone img{border-radius:27px}
+.devices .iphone{position:absolute;right:-10px;bottom:0;width:27%}
+.sec{padding:76px 0;border-top:1px solid var(--line)}
+.eyebrow{display:block;color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.sec h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.center{text-align:center;max-width:760px;margin:0 auto}
+.sec .lead{color:var(--muted);font-size:1.06rem}
+.star{background:linear-gradient(180deg,#0b1d14,#08100c)}
+.star .ipad{margin:34px auto 0;max-width:1120px}
+.callouts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.callout{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.callout b{display:block;margin-bottom:4px}
+.callout p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.55}
+.num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:.85rem;margin-bottom:10px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.feat.rev .media{order:2}
+.phones{display:flex;gap:18px;justify-content:center;align-items:flex-start}
+.phones .iphone{width:46%;max-width:290px}
+.phones .iphone:nth-child(2){margin-top:44px}
+ul.ticks{list-style:none;padding:0;margin:16px 0 0}
+ul.ticks li{position:relative;padding-left:28px;margin:10px 0;color:var(--muted)}
+ul.ticks li b{color:var(--text)}
+ul.ticks li:before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--accent-soft);box-shadow:inset 0 0 0 2px var(--accent)}
+.ui{display:inline-block;border:1px solid var(--line);background:var(--card2);border-radius:7px;padding:0 7px;font-size:.9em;color:var(--text)}
+.chal-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:26px;align-items:start;margin-top:34px}
+.chal-grid .phones .iphone{width:48%}
+.beta{background:radial-gradient(800px 360px at 50% 0%,rgba(47,191,113,.14),transparent 70%)}
+.beta-card{max-width:820px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:38px 34px;text-align:center}
+.beta-card .ctas{justify-content:center}
+.phones.three{gap:14px}.phones.three .iphone{width:31%;max-width:270px}.phones.three .iphone:nth-child(2){margin-top:40px}.phones.three .iphone:nth-child(3){margin-top:10px}
+.stat-feat .phones .iphone:nth-child(2){margin-top:0}
+.acad-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px}
+.acad-card .iphone{max-width:300px;margin:0 auto}
+@media (max-width:980px){.acad-card{grid-template-columns:1fr;padding:26px 20px;gap:30px}.phones.three .iphone{width:31%}}
+.legal-head{padding:64px 0 0;border-top:1px solid var(--line)}
+section.block h2{color:var(--text)}
+.contact{border:1px solid rgba(47,191,113,.35)}
+@media (max-width:980px){.lp-hero .grid,.feat,.chal-grid{grid-template-columns:1fr;gap:34px}.feat.rev .media{order:0}.callouts{grid-template-columns:1fr 1fr}.topnav .hide-m{display:none}}
+@media (max-width:620px){.wide{padding:0 18px}.topnav{flex-wrap:nowrap;gap:10px}.brand{font-size:.98rem}.lp-hero{padding:40px 0 28px}.callouts{grid-template-columns:1fr}.sec{padding:56px 0}.ipad{border-width:6px;border-radius:16px}.iphone{border-width:5px;border-radius:26px}.iphone img{border-radius:21px}.topnav a:not(.btn){display:none}.devices .iphone{width:30%;right:-4px}.btn{width:100%}.btn.small{width:auto}.beta-card{padding:28px 18px}}
+
 @media print{body{background:#fff}.langsw{display:none}}
 </style>
 </head>
 <body>
 <span id="de" hidden></span><span id="en" hidden></span>
 <a class="skip" href="#inhalt"><span class="l-de" lang="de">Zum Inhalt springen</span><span class="l-en" lang="en">Skip to content</span></a>
-<header class="hero"><div class="wrap">
-  <div class="hero-row">
-    <img class="appicon" src="icon-180.png" width="84" height="84" alt="GolfRangeDrills App-Icon">
-    <div>
-      <h1>GolfRangeDrills</h1>
-      <p class="subtitle"><span class="l-de" lang="de">Trainings-App für die Driving Range – TestFlight Beta</span><span class="l-en" lang="en">Training app for the driving range – TestFlight beta</span></p>
-    </div>
-  </div>
-  <div class="toolbar">
-    <nav class="toc" aria-label="Navigation">
-      <a href="#datenschutz"><span class="l-de" lang="de">Datenschutz</span><span class="l-en" lang="en">Privacy</span></a>
-      <a href="#support"><span class="l-de" lang="de">Support</span><span class="l-en" lang="en">Support</span></a>
-      <a href="#impressum"><span class="l-de" lang="de">Impressum</span><span class="l-en" lang="en">Legal Notice</span></a>
-    </nav>
+<header class="topbar"><div class="wide">
+  <a class="brand" href="#top"><img src="icon-180.png" width="34" height="34" alt="">GolfRangeDrills</a>
+  <nav class="topnav" aria-label="Navigation">
+    <a class="hide-m" href="#analyse"><span class="l-de" lang="de">Analyse</span><span class="l-en" lang="en">Analysis</span></a>
+    <a class="hide-m" href="#training"><span class="l-de" lang="de">Training</span><span class="l-en" lang="en">Practice</span></a>
+    <a class="hide-m" href="#statistik"><span class="l-de" lang="de">Statistik</span><span class="l-en" lang="en">Statistics</span></a>
+    <a class="hide-m" href="#range-runde"><span class="l-de" lang="de">Range-Runde</span><span class="l-en" lang="en">Range round</span></a>
+    <a class="hide-m" href="#challenge">Challenge</a>
+    <a href="#support">Support</a>
+    <a href="privacy.html"><span class="l-de" lang="de">Datenschutz</span><span class="l-en" lang="en">Privacy</span></a>
     <div class="langsw" role="group" aria-label="Sprache / Language">
       <span class="js"><button type="button" data-lang="de" aria-pressed="true" lang="de">DE</button><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button></span>
       <span class="nojs"><a class="de" href="#de" lang="de" hreflang="de">DE</a><a class="en" href="#en" lang="en" hreflang="en">EN</a></span>
     </div>
-  </div>
+    <a class="btn small" href="#beta">Beta</a>
+  </nav>
 </div></header>
-<main id="inhalt"><div class="wrap">
+<div id="top"></div>
+<main id="inhalt">
+<section class="lp-hero"><div class="wide grid">
+  <div>
+    <span class="pill"><i></i><span class="l-de" lang="de">TestFlight-Beta · bald im App Store</span><span class="l-en" lang="en">TestFlight beta · coming to the App Store</span></span>
+    <h1><span class="l-de" lang="de">Üben mit <em>Plan</em> statt Bälle prügeln.</span><span class="l-en" lang="en">Practice with a <em>plan</em>, not just hitting balls.</span></h1>
+    <p class="lead"><span class="l-de" lang="de">GolfRangeDrills gibt Dir auf der Range Schläger und Flugkurve vor. Du bewertest jeden Schlag ehrlich – und die App zeigt Dir, was schon sitzt und was Du heute üben solltest.</span><span class="l-en" lang="en">GolfRangeDrills tells you which club and ball flight to hit. You rate every shot honestly – and the app shows you what already works and what to practise today.</span></p>
+    <div class="ctas"><a class="btn" href="https://testflight.apple.com/join/keJNHHsJ" rel="noopener"><span class="l-de" lang="de">Beta über TestFlight testen</span><span class="l-en" lang="en">Join the TestFlight beta</span></a><a class="btn ghost" href="mailto:golfrangedrills@slassak.de?subject=GolfRangeDrills%20App-Store-Launch&amp;body=Hallo%20Siegfried%2C%0A%0Abitte%20gib%20mir%20kurz%20Bescheid%2C%20sobald%20GolfRangeDrills%20im%20App%20Store%20verf%C3%BCgbar%20ist."><span class="l-de" lang="de">Zum App-Store-Start benachrichtigen</span><span class="l-en" lang="en">Notify me at App Store launch</span></a></div>
+    <!-- BETA-HINWEIS: beim Go nach der Beta-Freigabe diese eine Zeile entfernen -->
+    <p class="beta-note" data-beta-note><span class="l-de" lang="de"><b>Hinweis:</b> Aktuell in Apples Beta-Prüfung – kurz vor Freigabe.</span><span class="l-en" lang="en"><b>Note:</b> currently in Apple’s beta review – almost ready.</span></p>
+    <div class="facts"><span>iPhone &amp; iPad</span><span><span class="l-de" lang="de">Deutsch &amp; Englisch</span><span class="l-en" lang="en">English &amp; German</span></span><span><span class="l-de" lang="de">Daten in Deiner privaten iCloud</span><span class="l-en" lang="en">Data in your private iCloud</span></span><span><span class="l-de" lang="de">Keine Werbung, kein Tracking</span><span class="l-en" lang="en">No ads, no tracking</span></span></div>
+  </div>
+  <div class="devices">
+    <div class="ipad"><img src="img/ipad-drills-landscape.webp" width="1400" height="1050" alt="GolfRangeDrills auf dem iPad: Drill-Seite mit Vorgabe Rescue 19 · Fade und vier Bewertungs-Bällen"></div>
+    <div class="iphone"><img src="img/iphone-drill.webp" width="600" height="1304" alt="GolfRangeDrills auf dem iPhone: aktiver Drill mit Vorgabe und Bewertung"></div>
+  </div>
+</div></section>
+<section class="sec star" id="analyse"><div class="wide">
+  <div class="center">
+    <span class="eyebrow"><span class="l-de" lang="de">Analyse</span><span class="l-en" lang="en">Analysis</span></span>
+    <h2><span class="l-de" lang="de">Sieh auf einen Blick, wo Du stark bist – und wo nicht.</span><span class="l-en" lang="en">See at a glance where you are strong – and where you are not.</span></h2>
+    <p class="lead"><span class="l-de" lang="de">Die Analyse verbindet jeden Schläger mit jeder Flugkurve. Tippe auf eine Zelle, und GolfRangeDrills zeigt Dir die Kombination im Detail – mit einem Knopf, der Dich direkt zum Üben bringt.</span><span class="l-en" lang="en">The analysis combines every club with every ball flight. Tap a cell and GolfRangeDrills shows that combination in detail – with a button that takes you straight to practice.</span></p>
+  </div>
+  <div class="ipad"><img src="img/ipad-analyse.webp" width="2000" height="1500" alt="iPad-Analyse: Matrix Stärken &amp; Schwächen mit vielen Bewertungen, alle Schlägergruppen im Modus Mix, ausgewählte Zelle Gap Wedge 53 · Chip 5 mit Schnitt 1,8 und Knopf Jetzt üben"></div>
+  <div class="callouts">
+    <div class="callout"><span class="num">1</span><b><span class="l-de" lang="de">Stärken &amp; Schwächen</span><span class="l-en" lang="en">Strengths &amp; weaknesses</span></b><p><span class="l-de" lang="de">Farbige Matrix aus Schlägern und Flugkurven – von schwach (violett) bis stark (gold).</span><span class="l-en" lang="en">Colour-coded matrix of clubs and ball flights – from weak (purple) to strong (gold).</span></p></div>
+    <div class="callout"><span class="num">2</span><b><span class="l-de" lang="de">Zelle antippen – „Jetzt üben“</span><span class="l-en" lang="en">Tap a cell – “Practise now”</span></b><p><span class="l-de" lang="de">Schnitt, Verteilung der Sterne und letzte Bewertungen der Kombination. Ein Tipp auf „Jetzt üben“ startet den Drill.</span><span class="l-en" lang="en">Average, star distribution and recent ratings of the combination. One tap on “Practise now” starts the drill.</span></p></div>
+    <div class="callout"><span class="num">3</span><b><span class="l-de" lang="de">Heute üben</span><span class="l-en" lang="en">Practise today</span></b><p><span class="l-de" lang="de">Der Vorschlag des Tages und die zwei nächsten Kombinationen, die sich am meisten lohnen.</span><span class="l-en" lang="en">Today’s suggestion and the next two combinations worth practising most.</span></p></div>
+    <div class="callout"><span class="num">4</span><b><span class="l-de" lang="de">Fortschritt</span><span class="l-en" lang="en">Progress</span></b><p><span class="l-de" lang="de">Dein Schnitt nach Wochen oder Monaten – für jede Schlägergruppe.</span><span class="l-en" lang="en">Your average by week or month – for every club group.</span></p></div>
+  </div>
+</div></section>
+<section class="sec" id="training"><div class="wide">
+  <div class="feat">
+    <div class="media phones">
+      <div class="iphone"><img src="img/iphone-drill.webp" width="600" height="1304" alt="iPhone: aktiver Drill mit Vorgabe Schläger und Flugkurve und vier Bewertungs-Bällen" loading="lazy" decoding="async"></div>
+      <div class="iphone"><img src="img/iphone-history.webp" width="600" height="1304" alt="iPhone: Drill-Verlauf mit vielen bewerteten Drills nach Tagen" loading="lazy" decoding="async"></div>
+    </div>
+    <div>
+      <span class="eyebrow"><span class="l-de" lang="de">Training</span><span class="l-en" lang="en">Practice</span></span>
+      <h2><span class="l-de" lang="de">Ein Tipp auf „Neu“ – und Du weißt, was dran ist.</span><span class="l-en" lang="en">Tap “New” – and you know what’s next.</span></h2>
+      <p class="lead"><span class="l-de" lang="de">Die App nennt Dir Schläger und Flugkurve, zum Beispiel „Rescue 19 · Fade“ oder „Pitching Wedge · Chip 20“. Du spielst genau diesen Schlag und bewertest ihn mit einem bis vier Sternen.</span><span class="l-en" lang="en">The app names a club and ball flight, e.g. “Rescue 19 · Fade” or “Pitching Wedge · Chip 20”. You hit exactly that shot and rate it with one to four stars.</span></p>
+      <ul class="ticks">
+        <li><span class="l-de" lang="de"><b>Lang, Kurz oder Mix:</b> volle Schläge, kurzes Spiel oder beides – mit Deinen aktiven Schlägergruppen.</span><span class="l-en" lang="en"><b>Long, short or mix:</b> full shots, short game or both – with your active club groups.</span></li>
+        <li><span class="l-de" lang="de"><b>Schwächen kommen öfter:</b> schlecht bewertete Kombinationen schlägt die App häufiger vor, bis sie sitzen.</span><span class="l-en" lang="en"><b>Weaknesses come up more often:</b> poorly rated combinations are suggested more often until they work.</span></li>
+        <li><span class="l-de" lang="de"><b>Verlauf:</b> jeder Drill mit Datum, Schläger, Marke und Sternen.</span><span class="l-en" lang="en"><b>History:</b> every drill with date, club, brand and stars.</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+<section class="sec" id="bag"><div class="wide">
+  <div class="feat rev">
+    <div class="media phones">
+      <div class="iphone"><img src="img/iphone-clubs.webp" width="600" height="1304" alt="iPhone: Schläger-Übersicht mit Wedges und Eisen, Marken PXG und Titleist und Carry-Längen" loading="lazy" decoding="async"></div>
+    </div>
+    <div>
+      <span class="eyebrow"><span class="l-de" lang="de">Dein Bag</span><span class="l-en" lang="en">Your bag</span></span>
+      <h2><span class="l-de" lang="de">Deine Schläger, Deine Flugkurven.</span><span class="l-en" lang="en">Your clubs, your ball flights.</span></h2>
+      <p class="lead"><span class="l-de" lang="de">Lege Dein Bag so an, wie Du wirklich spielst – mit Marke, Carry-Länge und Kategorie. Gruppen wie Wedges, Eisen oder Hölzer schaltest Du mit einem Tipp aktiv.</span><span class="l-en" lang="en">Set up your bag the way you really play – with brand, carry distance and category. Switch groups like wedges, irons or woods on with one tap.</span></p>
+      <ul class="ticks">
+        <li><span class="l-de" lang="de"><b>Schnellzugriff</b> auf die Gruppen, die Du gerade übst.</span><span class="l-en" lang="en"><b>Quick access</b> to the groups you are practising.</span></li>
+        <li><span class="l-de" lang="de"><b>Eigene Flugkurven</b> wie Draw, Fade, Gerade oder Chip 15.</span><span class="l-en" lang="en"><b>Custom ball flights</b> like draw, fade, straight or chip 15.</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+<section class="sec" id="statistik"><div class="wide"><div class="feat stat-feat"><div class="media phones"><div class="iphone"><img src="img/iphone-statistics.webp" width="600" height="1304" alt="iPhone: Statistik mit 392 Drills, Schlägergruppen Driver, Hölzer, Hybrids und Eisen mit Sterne-Verteilung und Balkendiagramm" loading="lazy" decoding="async"></div></div><div><span class="eyebrow"><span class="l-de" lang="de">Statistik</span><span class="l-en" lang="en">Statistics</span></span><h2><span class="l-de" lang="de">Alle Drills nach Schlägergruppen – auf einen Blick.</span><span class="l-en" lang="en">All drills by club group – at a glance.</span></h2><p class="lead"><span class="l-de" lang="de">Die Statistik zeigt Dir je Gruppe, wie viele Drills Du gespielt hast, wie Du sie bewertet hast und wie sich Dein Schnitt entwickelt.</span><span class="l-en" lang="en">The statistics show you per group how many drills you played, how you rated them and how your average develops.</span></p><ul class="ticks"><li><span class="l-de" lang="de"><b>Zeitraum:</b> Heute, Woche, Monat, Jahr oder Alle.</span><span class="l-en" lang="en"><b>Period:</b> today, week, month, year or all.</span></li><li><span class="l-de" lang="de"><b>Filter:</b> Lang, Kurz oder Mix – und Training, Challenge oder beides.</span><span class="l-en" lang="en"><b>Filters:</b> long, short or mix – and practice, challenge or both.</span></li><li><span class="l-de" lang="de"><b>Sterne-Verteilung</b> und die letzten Bewertungen jeder Gruppe als Balken.</span><span class="l-en" lang="en"><b>Star distribution</b> and the latest ratings of each group as bars.</span></li></ul></div></div></div></section>
+<section class="sec" id="range-runde"><div class="wide"><div class="center"><span class="eyebrow"><span class="l-de" lang="de">Range-Runde</span><span class="l-en" lang="en">Range round</span></span><h2><span class="l-de" lang="de">18 Bahnen auf der Range – Schlag für Schlag.</span><span class="l-en" lang="en">18 holes on the range – shot by shot.</span></h2><p class="lead"><span class="l-de" lang="de">Die Range-Runde simuliert einen Platz: Auf jeder Bahn bekommst Du Restweite, Schläger und Flugkurve vorgegeben, bewertest Deinen Schlag – und am Ende steht Dein Score.</span><span class="l-en" lang="en">The range round simulates a course: on every hole you get the remaining distance, club and ball flight, rate your shot – and at the end you see your score.</span></p></div><div class="phones three" style="margin-top:34px"><div class="iphone"><img src="img/iphone-range-round.webp" width="600" height="1304" alt="iPhone im Hochformat: Range-Runde, Bahn 1, Schlag 3 im kurzen Spiel mit Lob Wedge · Chip 25 und vier Bewertungs-Bällen" loading="lazy" decoding="async"></div><div class="iphone"><img src="img/iphone-range-round-summary.webp" width="600" height="1304" alt="iPhone im Hochformat: Zusammenfassung einer Runde mit 87 · +15, GIR, Putts, beste und schwächste Bahn" loading="lazy" decoding="async"></div><div class="iphone"><img src="img/iphone-range-round-scorecard.webp" width="600" height="1304" alt="iPhone im Hochformat: Scorekarte mit Par, Länge, Schlagvorgabe, Score und Putts je Bahn" loading="lazy" decoding="async"></div></div><ul class="ticks" style="max-width:760px;margin:30px auto 0"><li><span class="l-de" lang="de"><b>Abschlag, Annäherung, kurzes Spiel</b> bis zum Einlochen – mit Deinen eigenen Schlägern.</span><span class="l-en" lang="en"><b>Tee shot, approach, short game</b> until you hole out – with your own clubs.</span></li><li><span class="l-de" lang="de"><b>Zusammenfassung:</b> Score zum Par, Grüns in Regulation, Putts sowie beste und schwächste Bahn.</span><span class="l-en" lang="en"><b>Summary:</b> score to par, greens in regulation, putts plus best and worst hole.</span></li><li><span class="l-de" lang="de"><b>Scorekarte</b> mit Out und In, dazu Rundenliste und Bestenliste.</span><span class="l-en" lang="en"><b>Scorecard</b> with out and in, plus rounds list and leaderboard.</span></li></ul></div></section>
+<section class="sec" id="challenge"><div class="wide">
+  <div class="center">
+    <span class="eyebrow">Challenge</span>
+    <h2><span class="l-de" lang="de">Zwei Spieler, eine Range – und eine Siegerin oder ein Sieger.</span><span class="l-en" lang="en">Two players, one range – and one winner.</span></h2>
+    <p class="lead"><span class="l-de" lang="de">Fordere Deine Flightpartner heraus: Alle bekommen dieselben Vorgaben, jeder bewertet seinen Schlag, die App zählt die Sterne. Am Ende siehst Du den Sieger und die komplette Challenge-Historie.</span><span class="l-en" lang="en">Challenge your playing partners: everyone gets the same targets, everyone rates their shot, the app counts the stars. At the end you see the winner and the full challenge history.</span></p>
+  </div>
+  <div class="chal-grid">
+    <div class="ipad"><img src="img/ipad-challenge-landscape.webp" width="1400" height="1050" alt="iPad: laufende Challenge Siegfried gegen Anna, Drill 2 von 5" loading="lazy" decoding="async"></div>
+    <div class="phones">
+      <div class="iphone"><img src="img/iphone-challenge-turn.webp" width="600" height="1304" alt="iPhone: Challenge mitten im Zug, Siegfried ist dran" loading="lazy" decoding="async"></div>
+      <div class="iphone"><img src="img/iphone-challenge-result.webp" width="600" height="1304" alt="iPhone: Challenge-Ergebnis Sieger Siegfried mit 16 zu 13 Sternen" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</div></section>
+<section class="sec" id="akademie"><div class="wide"><div class="acad-card"><div class="iphone"><img src="img/iphone-academy.webp" width="600" height="1304" alt="iPhone: Über-Seite der App mit der Empfehlung der Golf Akademie Hubbelrath und drei Tipps zum Training mit der App" loading="lazy" decoding="async"></div><div><span class="eyebrow"><span class="l-de" lang="de">Über die App</span><span class="l-en" lang="en">About the app</span></span><h2><span class="l-de" lang="de">Empfohlen von der Golf Akademie Hubbelrath.</span><span class="l-en" lang="en">Recommended by Golf Akademie Hubbelrath.</span></h2><p class="lead"><span class="l-de" lang="de">In der App findest Du auf der Seite „Über“ die Empfehlung der Golf Akademie Hubbelrath – mit drei kurzen Tipps, wie Du GolfRangeDrills im Training einsetzt.</span><span class="l-en" lang="en">On the “About” page of the app you find the recommendation of Golf Akademie Hubbelrath – with three short tips on how to use GolfRangeDrills in your training.</span></p><ul class="ticks"><li><span class="l-de" lang="de"><b>Neu tippen:</b> die App gibt Schläger und Flugkurve vor.</span><span class="l-en" lang="en"><b>Tap New:</b> the app gives you club and ball flight.</span></li><li><span class="l-de" lang="de"><b>Schlag bewerten:</b> ehrlich, mit den Bewertungsbällen.</span><span class="l-en" lang="en"><b>Rate your shot:</b> honestly, with the rating balls.</span></li><li><span class="l-de" lang="de"><b>Schwächen üben:</b> was noch nicht sitzt, kommt öfter dran.</span><span class="l-en" lang="en"><b>Practise weaknesses:</b> what does not work yet comes up more often.</span></li></ul><p style="margin-top:20px"><a href="https://golfakademie.gc-hubbelrath.de/" rel="noopener">golfakademie.gc-hubbelrath.de ↗</a></p></div></div></div></section>
+<section class="sec beta" id="beta"><div class="wide">
+  <div class="beta-card">
+    <span class="eyebrow"><span class="l-de" lang="de">Mitmachen</span><span class="l-en" lang="en">Get involved</span></span>
+    <h2><span class="l-de" lang="de">Teste GolfRangeDrills vor allen anderen.</span><span class="l-en" lang="en">Try GolfRangeDrills before everyone else.</span></h2>
+    <p class="lead"><span class="l-de" lang="de">Die App ist auf Deutsch und Englisch für iPhone und iPad verfügbar. Installiere die kostenlose TestFlight-App von Apple und tritt über den Link der Beta bei – oder schick mir eine kurze Mail, dann sage ich Dir Bescheid, sobald GolfRangeDrills im App Store ist.</span><span class="l-en" lang="en">The app is available in English and German for iPhone and iPad. Install Apple’s free TestFlight app and join the beta via the link – or send me a short email and I’ll let you know as soon as GolfRangeDrills is in the App Store.</span></p>
+    <div class="ctas"><a class="btn" href="https://testflight.apple.com/join/keJNHHsJ" rel="noopener"><span class="l-de" lang="de">Beta über TestFlight testen</span><span class="l-en" lang="en">Join the TestFlight beta</span></a><a class="btn ghost" href="mailto:golfrangedrills@slassak.de?subject=GolfRangeDrills%20App-Store-Launch&amp;body=Hallo%20Siegfried%2C%0A%0Abitte%20gib%20mir%20kurz%20Bescheid%2C%20sobald%20GolfRangeDrills%20im%20App%20Store%20verf%C3%BCgbar%20ist."><span class="l-de" lang="de">Zum App-Store-Start benachrichtigen</span><span class="l-en" lang="en">Notify me at App Store launch</span></a></div>
+    <!-- BETA-HINWEIS: beim Go nach der Beta-Freigabe diese eine Zeile entfernen -->
+    <p class="beta-note" data-beta-note><span class="l-de" lang="de"><b>Hinweis:</b> Aktuell in Apples Beta-Prüfung – kurz vor Freigabe.</span><span class="l-en" lang="en"><b>Note:</b> currently in Apple’s beta review – almost ready.</span></p>
+  </div>
+</div></section>
+<div class="legal-head"><div class="wrap"><span class="eyebrow"><span class="l-de" lang="de">Rechtliches &amp; Hilfe</span><span class="l-en" lang="en">Legal &amp; help</span></span><h2 style="margin:0"><span class="l-de" lang="de">Datenschutz, Support &amp; Impressum</span><span class="l-en" lang="en">Privacy, support &amp; legal notice</span></h2></div></div>
+
+<div class="wrap">
 
 <section class="block" id="datenschutz" aria-labelledby="h-privacy">
   <div class="l-de" lang="de">
@@ -258,7 +421,8 @@ html:not(.js):has(#en:target) .langsw .nojs a.en{background:var(--accent-soft);c
   </div>
 </section>
 
-</div></main>
+</div>
+</main>
 <footer><div class="wrap">
   <div>© 2026 Siegfried Lassak · GolfRangeDrills</div>
   <div><span class="l-de" lang="de"><a href="privacy.html">Datenschutz</a> · <a href="#support">Support</a> · <a href="#impressum">Impressum</a></span><span class="l-en" lang="en"><a href="privacy.html">Privacy</a> · <a href="#support">Support</a> · <a href="#impressum">Legal Notice</a></span></div>
