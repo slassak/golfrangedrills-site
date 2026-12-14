@@ -512,6 +512,7 @@ section.block h2{color:var(--text)}
   var EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   var root=document.documentElement;
   function lang(){return root.lang==='en'?'en':'de';}
+  function browserLang(){var l='';try{l=(navigator.languages&&navigator.languages[0])||navigator.language||'';}catch(e){}return /^de/i.test(l)?'de':'en';}
   function setPh(){var l=lang();var els=document.querySelectorAll('[data-ph-de]');for(var i=0;i<els.length;i++){els[i].placeholder=els[i].getAttribute('data-ph-'+l);}}
   setPh();
   try{new MutationObserver(setPh).observe(root,{attributes:true,attributeFilter:['lang']});}catch(e){}
@@ -530,7 +531,7 @@ section.block h2{color:var(--text)}
       show(null); busy=true; btn.disabled=true;
       var ctl=window.AbortController?new AbortController():null, to=setTimeout(function(){if(ctl)ctl.abort();},12000);
       fetch(ENDPOINT,{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({email:mail,consent:true,website:hp.value,t:Date.now()-shown,lang:lang()}),signal:ctl?ctl.signal:undefined})
+        body:JSON.stringify({email:mail,consent:true,website:hp.value,t:Date.now()-shown,lang:browserLang()}),signal:ctl?ctl.signal:undefined})
       .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {s:r.status,j:j};});})
       .then(function(res){
         if(res.s===200&&res.j.ok){var ms=ok.querySelectorAll('.mail');for(var i=0;i<ms.length;i++){ms[i].textContent=mail;}form.hidden=true;ok.hidden=false;box.querySelector('.notify-lead').hidden=true;return;}
