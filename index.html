@@ -135,6 +135,31 @@ section.block h2{color:var(--text)}
 @media (max-width:620px){.wide{padding:0 18px}.topnav{flex-wrap:nowrap;gap:10px}.brand{font-size:.98rem}.lp-hero{padding:40px 0 28px}.callouts{grid-template-columns:1fr}.sec{padding:56px 0}.ipad{border-width:6px;border-radius:16px}.iphone{border-width:5px;border-radius:26px}.iphone img{border-radius:21px}.topnav a:not(.btn){display:none}.devices .iphone{width:30%;right:-4px}.btn{width:100%}.btn.small{width:auto}.beta-card{padding:28px 18px}}
 
 @media print{body{background:#fff}.langsw{display:none}}
+
+/* ===== App-Store-Start-Anmeldung ===== */
+.notify{max-width:540px;margin:6px 0 4px}
+.beta-card .notify{margin:6px auto 4px;text-align:left}
+.notify-lead{color:var(--muted);font-size:.95rem;margin:0 0 8px}
+.notify-row{display:flex;gap:8px}
+.notify-row input{flex:1;min-width:0;background:var(--bg2);color:var(--text);border:1.5px solid var(--line);border-radius:999px;padding:11px 16px;font:inherit;font-size:1rem}
+.notify-row input::placeholder{color:#6f8a7b}
+.notify-row input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,191,113,.25)}
+.notify-row .btn{cursor:pointer;font-family:inherit;padding:11px 18px;white-space:nowrap}
+.notify-row .btn[disabled]{opacity:.6;cursor:wait}
+.notify .invalid input[type=email]{border-color:#ff7a6b}
+.notify-consent{display:flex;gap:9px;align-items:flex-start;margin:10px 0 0;font-size:.82rem;color:var(--muted);line-height:1.45;cursor:pointer}
+.notify-consent input{flex:0 0 auto;width:18px;height:18px;margin:1px 0 0;accent-color:var(--accent)}
+.notify-consent.invalid{color:#ff9b8f}
+.notify-msg{border-radius:12px;padding:10px 14px;margin:10px 0 0;font-size:.9rem;background:rgba(255,122,107,.1);border:1px solid rgba(255,122,107,.45);color:#ffb3aa}
+.notify-msg b{color:#ffd0ca}
+.notify-ok{display:flex;gap:12px;align-items:flex-start;background:var(--accent-soft);border:1px solid rgba(47,191,113,.45);border-radius:14px;padding:14px 16px;font-size:.93rem;color:var(--text)}
+.notify-ok .ic{font-size:1.4rem;line-height:1.2}
+.notify-ok b{display:block;font-size:1rem;margin-bottom:2px}
+.notify-ok span.mail{color:var(--accent);font-weight:600;word-break:break-all}
+.notify .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.notify .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.notify [hidden]{display:none!important}
+@media (max-width:480px){.notify-row{flex-direction:column}.notify-row .btn{width:100%}}
 </style>
 </head>
 <body>
@@ -164,7 +189,8 @@ section.block h2{color:var(--text)}
     <span class="pill"><i></i><span class="l-de" lang="de">TestFlight-Beta · bald im App Store</span><span class="l-en" lang="en">TestFlight beta · coming to the App Store</span></span>
     <h1><span class="l-de" lang="de">Üben mit <em>Plan</em> statt Bälle prügeln.</span><span class="l-en" lang="en">Practice with a <em>plan</em>, not just hitting balls.</span></h1>
     <p class="lead"><span class="l-de" lang="de">GolfRangeDrills gibt Dir auf der Range Schläger und Flugkurve vor. Du bewertest jeden Schlag ehrlich – und die App zeigt Dir, was schon sitzt und was Du heute üben solltest.</span><span class="l-en" lang="en">GolfRangeDrills tells you which club and ball flight to hit. You rate every shot honestly – and the app shows you what already works and what to practise today.</span></p>
-    <div class="ctas"><a class="btn" href="https://testflight.apple.com/join/keJNHHsJ" rel="noopener"><span class="l-de" lang="de">Beta über TestFlight testen</span><span class="l-en" lang="en">Join the TestFlight beta</span></a><a class="btn ghost" href="mailto:golfrangedrills@slassak.de?subject=GolfRangeDrills%20App-Store-Launch&amp;body=Hallo%20Siegfried%2C%0A%0Abitte%20gib%20mir%20kurz%20Bescheid%2C%20sobald%20GolfRangeDrills%20im%20App%20Store%20verf%C3%BCgbar%20ist."><span class="l-de" lang="de">Zum App-Store-Start benachrichtigen</span><span class="l-en" lang="en">Notify me at App Store launch</span></a></div>
+    <div class="ctas"><a class="btn" href="https://testflight.apple.com/join/keJNHHsJ" rel="noopener"><span class="l-de" lang="de">Beta über TestFlight testen</span><span class="l-en" lang="en">Join the TestFlight beta</span></a></div>
+    <div class="notify" id="anmeldung" data-grd-notify><p class="notify-lead"><span class="l-de" lang="de">Lieber warten, bis die App im App Store ist? Wir sagen Dir Bescheid.</span><span class="l-en" lang="en">Rather wait until the app is in the App Store? We’ll let you know.</span></p><form class="grd-signup" novalidate><div class="hp" aria-hidden="true"><label>Bitte leer lassen<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div><div class="notify-row"><label class="sr" for="grd-em"><span class="l-de" lang="de">E-Mail-Adresse</span><span class="l-en" lang="en">Email address</span></label><input id="grd-em" type="email" name="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Deine E-Mail-Adresse" data-ph-de="Deine E-Mail-Adresse" data-ph-en="Your email address" required><button class="btn ghost" type="submit"><span class="l-de" lang="de">Benachrichtigen</span><span class="l-en" lang="en">Notify me</span></button></div><label class="notify-consent"><input type="checkbox" name="consent"><span><span class="l-de" lang="de">Ich bin einverstanden, dass meine E-Mail-Adresse gespeichert wird, um mich <b>einmalig</b> zu benachrichtigen, sobald GolfRangeDrills im App Store verfügbar ist. Ich kann meine Einwilligung jederzeit widerrufen, z. B. über den Abmeldelink in der E-Mail. Mehr dazu in der <a href="privacy.html#anmeldung" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span><span class="l-en" lang="en">I agree that my email address is stored so that I am notified <b>once</b> when GolfRangeDrills is available in the App Store. I can withdraw my consent at any time, e.g. via the unsubscribe link in the email. More in the <a href="privacy.html#signup" target="_blank" rel="noopener">privacy policy</a>.</span></span></label><div class="notify-msg" data-msg="invalid" role="alert" hidden><span class="l-de" lang="de"><b>Bitte prüfe Deine E-Mail-Adresse.</b> Sie scheint nicht vollständig zu sein.</span><span class="l-en" lang="en"><b>Please check your email address.</b> It doesn’t seem to be complete.</span></div><div class="notify-msg" data-msg="consent" role="alert" hidden><span class="l-de" lang="de"><b>Bitte setze das Häkchen bei der Einwilligung.</b> Ohne sie darf ich Dir keine E-Mail schicken.</span><span class="l-en" lang="en"><b>Please tick the consent box.</b> Without it I can’t send you an email.</span></div><div class="notify-msg" data-msg="both" role="alert" hidden><span class="l-de" lang="de"><b>Bitte prüfe Deine Angaben.</b> Die E-Mail-Adresse ist ungültig, und die Einwilligung fehlt.</span><span class="l-en" lang="en"><b>Please check your details.</b> The email address is invalid and the consent is missing.</span></div><div class="notify-msg" data-msg="rate" role="alert" hidden><span class="l-de" lang="de"><b>Zu viele Versuche.</b> Bitte warte eine Minute und versuche es dann noch einmal.</span><span class="l-en" lang="en"><b>Too many attempts.</b> Please wait a minute and try again.</span></div><div class="notify-msg" data-msg="down" role="alert" hidden><span class="l-de" lang="de"><b>Die Anmeldung ist gerade nicht möglich.</b> Unser Anmeldeserver ist im Moment nicht erreichbar. Bitte versuche es in ein paar Minuten noch einmal.</span><span class="l-en" lang="en"><b>Sign-up is not possible right now.</b> Our sign-up server can’t be reached at the moment. Please try again in a few minutes.</span></div></form><div class="notify-ok" role="status" hidden><span class="ic">✉</span><div><span class="l-de" lang="de"><b>Bitte bestätige Deine E-Mail-Adresse.</b>Wir haben eine E-Mail an <span class="mail"></span> geschickt. Klicke auf den Link darin, dann bist Du für die Benachrichtigung zum App-Store-Start angemeldet. Keine Mail bekommen? Schau bitte auch im Spam-Ordner nach.</span><span class="l-en" lang="en"><b>Please confirm your email address.</b>We’ve sent an email to <span class="mail"></span>. Click the link in it to complete your sign-up for the App Store launch notification. No email? Please also check your spam folder.</span></div></div></div>
     <!-- BETA-HINWEIS: beim Go nach der Beta-Freigabe diese eine Zeile entfernen -->
     <p class="beta-note" data-beta-note><span class="l-de" lang="de"><b>Hinweis:</b> Aktuell in Apples Beta-Prüfung – kurz vor Freigabe.</span><span class="l-en" lang="en"><b>Note:</b> currently in Apple’s beta review – almost ready.</span></p>
     <div class="facts"><span>iPhone &amp; iPad</span><span><span class="l-de" lang="de">Deutsch &amp; Englisch</span><span class="l-en" lang="en">English &amp; German</span></span><span><span class="l-de" lang="de">Daten in Deiner privaten iCloud</span><span class="l-en" lang="en">Data in your private iCloud</span></span><span><span class="l-de" lang="de">Keine Werbung, kein Tracking</span><span class="l-en" lang="en">No ads, no tracking</span></span></div>
@@ -243,8 +269,9 @@ section.block h2{color:var(--text)}
   <div class="beta-card">
     <span class="eyebrow"><span class="l-de" lang="de">Mitmachen</span><span class="l-en" lang="en">Get involved</span></span>
     <h2><span class="l-de" lang="de">Teste GolfRangeDrills vor allen anderen.</span><span class="l-en" lang="en">Try GolfRangeDrills before everyone else.</span></h2>
-    <p class="lead"><span class="l-de" lang="de">Die App ist auf Deutsch und Englisch für iPhone und iPad verfügbar. Installiere die kostenlose TestFlight-App von Apple und tritt über den Link der Beta bei – oder schick mir eine kurze Mail, dann sage ich Dir Bescheid, sobald GolfRangeDrills im App Store ist.</span><span class="l-en" lang="en">The app is available in English and German for iPhone and iPad. Install Apple’s free TestFlight app and join the beta via the link – or send me a short email and I’ll let you know as soon as GolfRangeDrills is in the App Store.</span></p>
-    <div class="ctas"><a class="btn" href="https://testflight.apple.com/join/keJNHHsJ" rel="noopener"><span class="l-de" lang="de">Beta über TestFlight testen</span><span class="l-en" lang="en">Join the TestFlight beta</span></a><a class="btn ghost" href="mailto:golfrangedrills@slassak.de?subject=GolfRangeDrills%20App-Store-Launch&amp;body=Hallo%20Siegfried%2C%0A%0Abitte%20gib%20mir%20kurz%20Bescheid%2C%20sobald%20GolfRangeDrills%20im%20App%20Store%20verf%C3%BCgbar%20ist."><span class="l-de" lang="de">Zum App-Store-Start benachrichtigen</span><span class="l-en" lang="en">Notify me at App Store launch</span></a></div>
+    <p class="lead"><span class="l-de" lang="de">Die App ist auf Deutsch und Englisch für iPhone und iPad verfügbar. Installiere die kostenlose TestFlight-App von Apple und tritt über den Link der Beta bei – oder trag Dich unten ein, dann sage ich Dir Bescheid, sobald GolfRangeDrills im App Store ist.</span><span class="l-en" lang="en">The app is available in English and German for iPhone and iPad. Install Apple’s free TestFlight app and join the beta via the link – or sign up below and I’ll let you know as soon as GolfRangeDrills is in the App Store.</span></p>
+    <div class="ctas"><a class="btn" href="https://testflight.apple.com/join/keJNHHsJ" rel="noopener"><span class="l-de" lang="de">Beta über TestFlight testen</span><span class="l-en" lang="en">Join the TestFlight beta</span></a></div>
+    <div class="notify" id="anmeldung-2" data-grd-notify><p class="notify-lead"><span class="l-de" lang="de">Lieber warten, bis die App im App Store ist? Wir sagen Dir Bescheid.</span><span class="l-en" lang="en">Rather wait until the app is in the App Store? We’ll let you know.</span></p><form class="grd-signup" novalidate><div class="hp" aria-hidden="true"><label>Bitte leer lassen<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div><div class="notify-row"><label class="sr" for="grd-em-2"><span class="l-de" lang="de">E-Mail-Adresse</span><span class="l-en" lang="en">Email address</span></label><input id="grd-em-2" type="email" name="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Deine E-Mail-Adresse" data-ph-de="Deine E-Mail-Adresse" data-ph-en="Your email address" required><button class="btn ghost" type="submit"><span class="l-de" lang="de">Benachrichtigen</span><span class="l-en" lang="en">Notify me</span></button></div><label class="notify-consent"><input type="checkbox" name="consent"><span><span class="l-de" lang="de">Ich bin einverstanden, dass meine E-Mail-Adresse gespeichert wird, um mich <b>einmalig</b> zu benachrichtigen, sobald GolfRangeDrills im App Store verfügbar ist. Ich kann meine Einwilligung jederzeit widerrufen, z. B. über den Abmeldelink in der E-Mail. Mehr dazu in der <a href="privacy.html#anmeldung" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span><span class="l-en" lang="en">I agree that my email address is stored so that I am notified <b>once</b> when GolfRangeDrills is available in the App Store. I can withdraw my consent at any time, e.g. via the unsubscribe link in the email. More in the <a href="privacy.html#signup" target="_blank" rel="noopener">privacy policy</a>.</span></span></label><div class="notify-msg" data-msg="invalid" role="alert" hidden><span class="l-de" lang="de"><b>Bitte prüfe Deine E-Mail-Adresse.</b> Sie scheint nicht vollständig zu sein.</span><span class="l-en" lang="en"><b>Please check your email address.</b> It doesn’t seem to be complete.</span></div><div class="notify-msg" data-msg="consent" role="alert" hidden><span class="l-de" lang="de"><b>Bitte setze das Häkchen bei der Einwilligung.</b> Ohne sie darf ich Dir keine E-Mail schicken.</span><span class="l-en" lang="en"><b>Please tick the consent box.</b> Without it I can’t send you an email.</span></div><div class="notify-msg" data-msg="both" role="alert" hidden><span class="l-de" lang="de"><b>Bitte prüfe Deine Angaben.</b> Die E-Mail-Adresse ist ungültig, und die Einwilligung fehlt.</span><span class="l-en" lang="en"><b>Please check your details.</b> The email address is invalid and the consent is missing.</span></div><div class="notify-msg" data-msg="rate" role="alert" hidden><span class="l-de" lang="de"><b>Zu viele Versuche.</b> Bitte warte eine Minute und versuche es dann noch einmal.</span><span class="l-en" lang="en"><b>Too many attempts.</b> Please wait a minute and try again.</span></div><div class="notify-msg" data-msg="down" role="alert" hidden><span class="l-de" lang="de"><b>Die Anmeldung ist gerade nicht möglich.</b> Unser Anmeldeserver ist im Moment nicht erreichbar. Bitte versuche es in ein paar Minuten noch einmal.</span><span class="l-en" lang="en"><b>Sign-up is not possible right now.</b> Our sign-up server can’t be reached at the moment. Please try again in a few minutes.</span></div></form><div class="notify-ok" role="status" hidden><span class="ic">✉</span><div><span class="l-de" lang="de"><b>Bitte bestätige Deine E-Mail-Adresse.</b>Wir haben eine E-Mail an <span class="mail"></span> geschickt. Klicke auf den Link darin, dann bist Du für die Benachrichtigung zum App-Store-Start angemeldet. Keine Mail bekommen? Schau bitte auch im Spam-Ordner nach.</span><span class="l-en" lang="en"><b>Please confirm your email address.</b>We’ve sent an email to <span class="mail"></span>. Click the link in it to complete your sign-up for the App Store launch notification. No email? Please also check your spam folder.</span></div></div></div>
     <!-- BETA-HINWEIS: beim Go nach der Beta-Freigabe diese eine Zeile entfernen -->
     <p class="beta-note" data-beta-note><span class="l-de" lang="de"><b>Hinweis:</b> Aktuell in Apples Beta-Prüfung – kurz vor Freigabe.</span><span class="l-en" lang="en"><b>Note:</b> currently in Apple’s beta review – almost ready.</span></p>
   </div>
@@ -475,6 +502,48 @@ section.block h2{color:var(--text)}
       }
     }
   });
+})();
+</script>
+
+<script>
+/* App-Store-Start-Anmeldung: Daten gehen nur an server.slassak.de */
+(function(){
+  var ENDPOINT='https://server.slassak.de/api/launch-signup';
+  var EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var root=document.documentElement;
+  function lang(){return root.lang==='en'?'en':'de';}
+  function browserLang(){var l='';try{l=(navigator.languages&&navigator.languages[0])||navigator.language||'';}catch(e){}return /^de/i.test(l)?'de':'en';}
+  function setPh(){var l=lang();var els=document.querySelectorAll('[data-ph-de]');for(var i=0;i<els.length;i++){els[i].placeholder=els[i].getAttribute('data-ph-'+l);}}
+  setPh();
+  try{new MutationObserver(setPh).observe(root,{attributes:true,attributeFilter:['lang']});}catch(e){}
+  var boxes=document.querySelectorAll('[data-grd-notify]');
+  for(var b=0;b<boxes.length;b++){(function(box){
+    var form=box.querySelector('form'),em=form.querySelector('input[name=email]'),cb=form.querySelector('input[name=consent]'),
+        hp=form.querySelector('input[name=website]'),btn=form.querySelector('button[type=submit]'),ok=box.querySelector('.notify-ok'),
+        shown=Date.now(),busy=false;
+    function show(which){var ms=form.querySelectorAll('[data-msg]');for(var i=0;i<ms.length;i++){ms[i].hidden=ms[i].getAttribute('data-msg')!==which;}}
+    function mark(badMail,badConsent){em.parentNode.classList.toggle('invalid',!!badMail);cb.parentNode.classList.toggle('invalid',!!badConsent);}
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault(); if(busy) return;
+      var mail=(em.value||'').trim(),badM=!EMAIL.test(mail)||mail.length>254,badC=!cb.checked;
+      mark(badM,badC);
+      if(badM||badC){show(badM&&badC?'both':(badM?'invalid':'consent'));(badM?em:cb).focus();return;}
+      show(null); busy=true; btn.disabled=true;
+      var ctl=window.AbortController?new AbortController():null, to=setTimeout(function(){if(ctl)ctl.abort();},12000);
+      fetch(ENDPOINT,{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({email:mail,consent:true,website:hp.value,t:Date.now()-shown,lang:browserLang()}),signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {s:r.status,j:j};});})
+      .then(function(res){
+        if(res.s===200&&res.j.ok){var ms=ok.querySelectorAll('.mail');for(var i=0;i<ms.length;i++){ms[i].textContent=mail;}form.hidden=true;ok.hidden=false;box.querySelector('.notify-lead').hidden=true;return;}
+        if(res.s===400&&res.j.error==='invalid_email'){mark(true,false);show('invalid');return;}
+        if(res.s===400&&res.j.error==='consent_required'){mark(false,true);show('consent');return;}
+        if(res.s===429){show('rate');return;}
+        show('down');
+      })
+      .catch(function(){show('down');})
+      .then(function(){clearTimeout(to);busy=false;btn.disabled=false;});
+    });
+  })(boxes[b]);}
 })();
 </script>
 </body>
